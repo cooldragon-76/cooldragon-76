@@ -1,8 +1,8 @@
 ### Arén Manero
 
-Co-Founder @ **RHUNOR** · Schüler an der Kantonsschule Heerbrugg (1. Klasse, Buchs SG).
-
-Ich baue eigene Lern-Webseiten für den Schulalltag und arbeite an ersten Software-Projekten in Python und C++.
+Co-Founder @ **RHUNOR**
+Founder    @ **Reweb Studio**
+· Schüler an der Kantonsschule Heerbrugg (1. Klasse).
 
 **Fokus**
 - **RHUNOR:** Mitgründer gemeinsam mit Simon Eggert
